@@ -1,7 +1,7 @@
 require "rails_helper"
 
 RSpec.describe MonthlyResultAveragesCalculator do
-  let(:calculation_date) { Date.new(2026, 2, 16) } 
+  let(:calculation_date) { Date.new(2026, 2, 16) }
 
   before do
     allow(MonthlyCalculationDateChecker)
